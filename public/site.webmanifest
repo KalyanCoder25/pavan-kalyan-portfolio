@@ -1,0 +1,21 @@
+{
+  "name": "Yadavalli Pavan Kalyan — Portfolio",
+  "short_name": "Pavan Kalyan",
+  "description": "Cloud Infrastructure & Backend Engineer portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
