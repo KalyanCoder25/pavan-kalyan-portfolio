@@ -125,7 +125,7 @@ export const certifications: Certification[] = [
   {
     name: "AWS Certified Developer – Associate",
     issuer: "Amazon Web Services",
-    status: "In Progress",
+    status: "Completed",
   },
   {
     name: "Cloud Computing",
