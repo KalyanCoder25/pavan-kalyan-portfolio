@@ -23,7 +23,7 @@ export const personal = {
   email: "2300032295@kluniversity.in",
   linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://linkedin.com",
   github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com",
-  githubUsername: process.env.NEXT_PUBLIC_GITHUB_USERNAME || "",
+  githubUsername: "KalyanCoder25",
   resumeFile: "/resume/YADAVALLI_PAVAN_KALYAN_Resume.pdf",
   tagline: "Building reliable, cloud-native backends — one deploy at a time.",
 } as const;
