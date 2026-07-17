@@ -110,7 +110,7 @@ export const projects: Project[] = [
       "Version-controlled the codebase using Git and GitHub, following structured commit practices to support collaborative, iterative development.",
     ],
     stack: ["Java", "Spring Boot", "React", "MySQL", "MongoDB", "Git"],
-    githubUrl: personal.github,
+    githubUrl: "https://github.com/KalyanCoder25/LibraryManagement",
     featured: true,
   },
 ];
