@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Download } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
-import MusicToggle from "./MusicToggle";
 import { personal } from "@/data/resume";
 import type { NavLink } from "@/types";
 import { cn } from "@/lib/utils";
@@ -66,7 +65,6 @@ export default function Header() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <MusicToggle />
           <a
             href={personal.resumeFile}
             download
