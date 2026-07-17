@@ -132,7 +132,7 @@ export default function Contact() {
                     type="text"
                     {...register("name")}
                     className="mt-1.5 w-full rounded-xl border border-border bg-white/5 px-4 py-3 text-sm outline-none transition-colors focus:border-accent"
-                    placeholder="Jane Doe"
+                    placeholder=""
                   />
                   {errors.name && (
                     <p className="mt-1 text-xs text-red-400">{errors.name.message}</p>
@@ -148,7 +148,7 @@ export default function Contact() {
                     type="email"
                     {...register("email")}
                     className="mt-1.5 w-full rounded-xl border border-border bg-white/5 px-4 py-3 text-sm outline-none transition-colors focus:border-accent"
-                    placeholder="jane@company.com"
+                    placeholder=""
                   />
                   {errors.email && (
                     <p className="mt-1 text-xs text-red-400">{errors.email.message}</p>
