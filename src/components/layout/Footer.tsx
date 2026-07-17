@@ -62,7 +62,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-border pt-6 text-xs text-muted sm:flex-row">
           <p>© {year} {personal.name}. All rights reserved.</p>
-          <p>Designed & built with Next.js, React Three Fiber & Framer Motion.</p>
+          <p></p>
         </div>
       </div>
     </footer>
