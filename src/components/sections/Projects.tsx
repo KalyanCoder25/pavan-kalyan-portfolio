@@ -101,14 +101,7 @@ export default function Projects() {
             <LatestRepos />
           </div>
 
-          <div className="mt-10">
-            <p className="text-xs font-mono uppercase tracking-widest text-muted">
-              Contribution Activity
-            </p>
-            <div className="mt-4">
-              <GitHubContributionGraph />
-            </div>
-          </div>
+          
         </div>
       </div>
     </section>
